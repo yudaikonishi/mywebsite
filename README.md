@@ -1,2 +1,2 @@
 # mywebsite
-This repository for IS 201 project
+This repository is for IS 201 project
