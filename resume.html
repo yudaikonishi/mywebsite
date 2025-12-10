@@ -1,0 +1,390 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Yudai Konishi - Résumé</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.0/font/bootstrap-icons.css">
+    <style>
+        body {
+            background-color: #f8f9fa;
+        }
+        .resume-container {
+            max-width: 900px;
+            margin: 40px auto;
+            background: white;
+            box-shadow: 0 0 20px rgba(0, 0, 0, 0.1);
+        }
+        .resume-header {
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            color: white;
+            padding: 40px;
+            text-align: center;
+        }
+        .resume-header h1 {
+            font-size: 2.5em;
+            margin-bottom: 10px;
+            font-weight: bold;
+        }
+        .contact-info {
+            display: flex;
+            justify-content: center;
+            gap: 20px;
+            flex-wrap: wrap;
+            margin-top: 15px;
+        }
+        .contact-info a {
+            color: white;
+            text-decoration: none;
+            display: flex;
+            align-items: center;
+            gap: 5px;
+        }
+        .contact-info a:hover {
+            text-decoration: underline;
+        }
+        .resume-section {
+            padding: 30px 40px;
+            border-bottom: 1px solid #e9ecef;
+        }
+        .resume-section:last-child {
+            border-bottom: none;
+        }
+        .section-title {
+            color: #667eea;
+            font-size: 1.8em;
+            font-weight: bold;
+            margin-bottom: 20px;
+            border-bottom: 3px solid #667eea;
+            padding-bottom: 10px;
+        }
+        .experience-item {
+            margin-bottom: 25px;
+        }
+        .experience-header {
+            display: flex;
+            justify-content: space-between;
+            align-items: baseline;
+            margin-bottom: 5px;
+        }
+        .company-name {
+            font-weight: bold;
+            font-size: 1.2em;
+            color: #2c3e50;
+        }
+        .date-range {
+            color: #6c757d;
+            font-style: italic;
+        }
+        .job-title {
+            font-weight: 600;
+            color: #495057;
+            margin-bottom: 10px;
+        }
+        .location {
+            color: #6c757d;
+            font-size: 0.95em;
+            margin-bottom: 10px;
+        }
+        .experience-item ul {
+            margin-left: 20px;
+        }
+        .experience-item li {
+            margin-bottom: 8px;
+            line-height: 1.6;
+        }
+        .skills-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+            gap: 10px;
+        }
+        .skill-badge {
+            background: #e7f3ff;
+            color: #667eea;
+            padding: 8px 15px;
+            border-radius: 20px;
+            text-align: center;
+            font-weight: 500;
+        }
+        .education-item {
+            margin-bottom: 20px;
+        }
+        .degree {
+            font-weight: bold;
+            font-size: 1.1em;
+            color: #2c3e50;
+        }
+        .school-name {
+            font-weight: 600;
+            color: #495057;
+        }
+        .gpa-honors {
+            color: #28a745;
+            font-weight: 600;
+            margin-top: 5px;
+        }
+        .additional-section {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 20px;
+        }
+        .additional-item h5 {
+            color: #667eea;
+            font-weight: bold;
+            margin-bottom: 10px;
+        }
+        .nav-buttons {
+            background: #f8f9fa;
+            padding: 20px 40px;
+            text-align: center;
+        }
+        .nav-buttons a {
+            margin: 0 10px;
+        }
+        @media print {
+            .nav-buttons {
+                display: none;
+            }
+        }
+    </style>
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar navbar-expand-lg navbar-dark bg-dark">
+        <div class="container">
+            <a class="navbar-brand" href="index.html">Yudai Konishi</a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item">
+                        <a class="nav-link" href="index.html">Home</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link active" href="resume.html">Résumé</a>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <div class="resume-container">
+        <!-- Header -->
+        <div class="resume-header">
+            <h1>YUDAI KONISHI</h1>
+            <p style="font-size: 1.2em; margin-bottom: 5px;">Accounting & Computer Science Student</p>
+            <div class="contact-info">
+                <a href="tel:3856288022">
+                    <i class="bi bi-telephone-fill"></i> (385) 628-8022
+                </a>
+                <a href="mailto:yudaikonishi1231@gmail.com">
+                    <i class="bi bi-envelope-fill"></i> yudaikonishi1231@gmail.com
+                </a>
+                <a href="https://www.linkedin.com/in/yudai1231" target="_blank">
+                    <i class="bi bi-linkedin"></i> linkedin.com/in/yudai1231
+                </a>
+            </div>
+        </div>
+
+        <!-- Skills Section -->
+        <div class="resume-section">
+            <h2 class="section-title">SKILLS</h2>
+            <div class="skills-grid">
+                <div class="skill-badge">Microsoft Excel</div>
+                <div class="skill-badge">Python</div>
+                <div class="skill-badge">Java</div>
+                <div class="skill-badge">Financial Accounting</div>
+                <div class="skill-badge">IT Skills</div>
+                <div class="skill-badge">Computer Science</div>
+                <div class="skill-badge">Bilingual (Japanese/English)</div>
+                <div class="skill-badge">Tutoring</div>
+                <div class="skill-badge">Customer Service</div>
+                <div class="skill-badge">Team Leadership</div>
+                <div class="skill-badge">Problem-Solving</div>
+                <div class="skill-badge">Adaptability</div>
+            </div>
+        </div>
+
+        <!-- Education Section -->
+        <div class="resume-section">
+            <h2 class="section-title">EDUCATION</h2>
+            
+            <div class="education-item">
+                <div class="experience-header">
+                    <div>
+                        <div class="school-name">BRIGHAM YOUNG UNIVERSITY</div>
+                        <div class="location">Provo, UT</div>
+                    </div>
+                    <div class="date-range">Sep 2025 - Present</div>
+                </div>
+                <div class="degree">Pre-Business Program</div>
+                <p class="mt-2">Planning to apply to the Marriott School of Business's Accounting program with interest in auditing and the CPA path.</p>
+            </div>
+
+            <div class="education-item">
+                <div class="experience-header">
+                    <div>
+                        <div class="school-name">ENSIGN COLLEGE</div>
+                        <div class="location">Salt Lake City, UT</div>
+                    </div>
+                    <div class="date-range">Jan 2024 - Aug 2025</div>
+                </div>
+                <div class="degree">Associate of Science - Computer Science</div>
+                <div class="gpa-honors">GPA: 4.0 (Perfect)</div>
+                <ul class="mt-2">
+                    <li>Maintained a perfect 4.0 GPA for all consecutive semesters, demonstrating strong academic discipline and commitment to excellence</li>
+                    <li>Awarded the Academic Merit Scholarship for three consecutive semesters, recognizing outstanding academic performance and dedication</li>
+                </ul>
+            </div>
+
+            <div class="education-item">
+                <div class="experience-header">
+                    <div>
+                        <div class="school-name">HAKODATE LA SALLE JUNIOR & SENIOR HIGH SCHOOL</div>
+                        <div class="location">Hokkaido, Japan</div>
+                    </div>
+                    <div class="date-range">Apr 2017 - Mar 2023</div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Experience Section -->
+        <div class="resume-section">
+            <h2 class="section-title">EXPERIENCE</h2>
+            
+            <div class="experience-item">
+                <div class="experience-header">
+                    <div>
+                        <div class="company-name">BRIGHAM YOUNG UNIVERSITY</div>
+                        <div class="location">Provo, UT</div>
+                    </div>
+                    <div class="date-range">Oct 2025 - Present</div>
+                </div>
+                <div class="job-title">Web Developer - Computer Science Department</div>
+                <ul>
+                    <li>Currently working as a web developer in the Computer Science Department</li>
+                    <li>Applying technical skills in Python, Java, and web development to support departmental projects</li>
+                </ul>
+            </div>
+
+            <div class="experience-item">
+                <div class="experience-header">
+                    <div>
+                        <div class="company-name">ENSIGN COLLEGE</div>
+                        <div class="location">Salt Lake City, UT</div>
+                    </div>
+                    <div class="date-range">Jan 2025 - Aug 2025</div>
+                </div>
+                <div class="job-title">Computer Science & Math Tutor</div>
+                <ul>
+                    <li>Provided one-on-one tutoring to over 50 students in subjects including Introductory Algebra, Discrete Math, and Java Programming, with a majority successfully accomplishing their academic goals</li>
+                    <li>Developed a patient and empathetic teaching approach to effectively explain complex concepts in my second language (English), which significantly improved student understanding and confidence</li>
+                    <li>Supported a student struggling with Quantitative Analysis and Personal Finance, resulting in them passing their final exam with a high grade and gaining the confidence to enroll in a more advanced Statistics class</li>
+                    <li>Deepened personal understanding of service and developed skills in patience, clarity, and empathy while strengthening my belief in the value of serving others</li>
+                </ul>
+            </div>
+
+            <div class="experience-item">
+                <div class="experience-header">
+                    <div>
+                        <div class="company-name">HOTEL GRANVIA OSAKA</div>
+                        <div class="location">Osaka, Japan</div>
+                    </div>
+                    <div class="date-range">Dec 2023 - Dec 2024</div>
+                </div>
+                <div class="job-title">Banquet Waiter</div>
+                <ul>
+                    <li>Provided high-quality, professional table service to guests at banquets, weddings, and large events</li>
+                    <li>Managed guest needs and requests efficiently and courteously in a fast-paced environment</li>
+                    <li>Collaborated with a team to ensure smooth event flow, timely meal service, and a positive dining experience for all attendees</li>
+                    <li>Developed strong communication and teamwork skills while upholding the hotel's high standards of service</li>
+                </ul>
+            </div>
+        </div>
+
+        <!-- Activity Section -->
+        <div class="resume-section">
+            <h2 class="section-title">LEADERSHIP & ACTIVITIES</h2>
+            
+            <div class="experience-item">
+                <div class="experience-header">
+                    <div>
+                        <div class="company-name">HAKODATE LA SALLE JUNIOR & SENIOR HIGH SCHOOL</div>
+                        <div class="location">Hokkaido, Japan</div>
+                    </div>
+                    <div class="date-range">May 2022 - May 2023</div>
+                </div>
+                <div class="job-title">Tennis Team Captain</div>
+                <ul>
+                    <li>Led a 15-member tennis team, overseeing practice schedules, court bookings, and travel logistics, while serving as the primary contact for advisors</li>
+                    <li>Successfully motivated and unified teammates with varying levels of motivation by establishing a clear team goal of participating in the All-Hokkaido Tournament</li>
+                    <li>Implemented fundamental physical fitness and strength training programs, fostering a more complex and innovative team mindset that led to collective participation in the All-Hokkaido Tournament</li>
+                    <li>Developed strong leadership, coordination, conflict resolution, and communication skills, emphasizing the importance of building trust and inspiring others through dialogue and cooperation</li>
+                </ul>
+            </div>
+        </div>
+
+        <!-- Additional Section -->
+        <div class="resume-section">
+            <h2 class="section-title">ADDITIONAL INFORMATION</h2>
+            <div class="additional-section">
+                <div class="additional-item">
+                    <h5><i class="bi bi-award-fill"></i> Certifications</h5>
+                    <ul>
+                        <li>Microsoft Office Specialist: Excel Associate (Microsoft 365 Apps)</li>
+                        <li>TOEFL iBT – Score: 91 (R: 21, L: 21, S: 27, W: 22)</li>
+                    </ul>
+                </div>
+                <div class="additional-item">
+                    <h5><i class="bi bi-translate"></i> Languages</h5>
+                    <ul>
+                        <li><strong>Japanese:</strong> Native or Bilingual</li>
+                        <li><strong>English:</strong> Professional Working Proficiency</li>
+                    </ul>
+                </div>
+                <div class="additional-item">
+                    <h5><i class="bi bi-laptop"></i> Technical Skills</h5>
+                    <ul>
+                        <li>Python Programming</li>
+                        <li>Java Programming</li>
+                        <li>Microsoft Excel (Advanced)</li>
+                        <li>Financial Accounting</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+
+        <!-- Navigation Buttons -->
+        <div class="nav-buttons">
+            <a href="index.html" class="btn btn-outline-primary">
+                <i class="bi bi-house-fill"></i> Back to Home
+            </a>
+            <a href="scratch.html" class="btn btn-outline-secondary">
+                <i class="bi bi-palette-fill"></i> View Scratch Page
+            </a>
+            <a href="javascript:window.print()" class="btn btn-outline-success">
+                <i class="bi bi-printer-fill"></i> Print Résumé
+            </a>
+        </div>
+    </div>
+
+    <!-- Footer -->
+    <footer class="bg-dark text-white text-center py-4 mt-5">
+        <div class="container">
+            <p class="mb-2">&copy; 2025 Yudai Konishi. All rights reserved.</p>
+            <div>
+                <a href="https://www.linkedin.com/in/yudai1231" target="_blank" class="text-white me-3">
+                    <i class="bi bi-linkedin fs-4"></i>
+                </a>
+                <a href="mailto:yudaikonishi1231@gmail.com" class="text-white">
+                    <i class="bi bi-envelope fs-4"></i>
+                </a>
+            </div>
+        </div>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
